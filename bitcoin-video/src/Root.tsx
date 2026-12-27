@@ -20,7 +20,7 @@ const DailyComposition: React.FC = () => (
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="BitcoinVsProperty" component={BitcoinVsProperty} durationInFrames={TOTAL_FRAMES} fps={30} width={1080} height={1920} />
-    <Composition id="OffPlanExplainer" component={Explainer} durationInFrames={EXPLAINER_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="RentalLawExplainer" component={Explainer} durationInFrames={EXPLAINER_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BitcoinDaily" component={DailyComposition} durationInFrames={DAILY_FRAMES + CLOSING_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );
