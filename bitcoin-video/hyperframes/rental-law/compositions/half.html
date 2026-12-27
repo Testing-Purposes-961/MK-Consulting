@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: hidden; font-family: 'Montserrat', 'Helvetica', sans-serif; }
+    #root svg { overflow: visible; }
+  </style>
+  <div id="root" data-composition-id="half" data-width="1080" data-height="1920">
+
+  <div id="half-sky" class="clip" data-start="0" data-duration="5" style="position:absolute;inset:0;background:linear-gradient(180deg,#e9802a 0%,#f5a548 55%,#ffd28a 100%)"></div>
+  <div id="half-sun" class="clip" data-start="0" data-duration="5" style="position:absolute;left:240px;top:170px;width:600px;height:600px;border-radius:300px;background:radial-gradient(circle,rgba(255,244,210,.95) 0%,rgba(255,244,210,0) 68%)"></div>
+  <div id="half-wall" class="clip" data-start="0" data-duration="5" style="position:absolute;left:0;right:0;top:0;height:1500px;background:linear-gradient(180deg,#f7b65c,#f0a44a);"></div>
+  <div id="half-floor" class="clip" data-start="0" data-duration="5" style="position:absolute;left:0;right:0;top:1500px;bottom:0;background:linear-gradient(180deg,#a85a26,#7a2e0e)"></div>
+  <div id="half-line" class="clip" data-start="0" data-duration="5" style="position:absolute;left:0;right:0;top:1498px;height:6px;background:#8a4515;opacity:.55"></div>
+    <div id="half-dots" data-layout-allow-safe-zone class="clip" data-start="0" data-duration="5" style="position:absolute;top:120px;right:80px;display:flex;gap:18px"><div style="width:64px;height:64px;border-radius:32px;border:5px solid #2b1606;background:transparent;color:#2b1606;font:800 32px 'Montserrat', 'Helvetica', sans-serif;display:flex;align-items:center;justify-content:center">1</div><div style="width:64px;height:64px;border-radius:32px;border:5px solid #2b1606;background:#2b1606;color:#ffb347;font:800 32px 'Montserrat', 'Helvetica', sans-serif;display:flex;align-items:center;justify-content:center">2</div><div style="width:64px;height:64px;border-radius:32px;border:5px solid rgba(43,22,6,.35);background:transparent;color:#2b1606;font:800 32px 'Montserrat', 'Helvetica', sans-serif;display:flex;align-items:center;justify-content:center">3</div><div style="width:64px;height:64px;border-radius:32px;border:5px solid rgba(43,22,6,.35);background:transparent;color:#2b1606;font:800 32px 'Montserrat', 'Helvetica', sans-serif;display:flex;align-items:center;justify-content:center">4</div></div>
+    <div id="half-c0" class="clip" data-start="0" data-duration="5" style="position:absolute;left:60px;right:60px;top:230px;text-align:center;font-family:'Montserrat', 'Helvetica', sans-serif;font-weight:800;font-size:64px;line-height:1.08;color:#2b1606;opacity:0;">That's only</div><div id="half-c1" class="clip" data-start="0" data-duration="5" style="position:absolute;left:60px;right:60px;top:329.12px;text-align:center;font-family:'Playfair Display', 'Georgia', serif;font-weight:700;font-size:150px;line-height:1.08;color:#4a1a06;opacity:0;font-style:italic;text-shadow:0 4px 0 #fff6e6,0 0 22px rgba(255,246,230,.75);">half the story</div><div id="half-c2" class="clip" data-start="0" data-duration="5" style="position:absolute;left:60px;right:60px;top:683.12px;text-align:center;font-family:'Montserrat', 'Helvetica', sans-serif;font-weight:800;font-size:60px;line-height:1.08;color:#2b1606;opacity:0;">and the one line</div><div id="half-c3" class="clip" data-start="0" data-duration="5" style="position:absolute;left:60px;right:60px;top:777.9200000000001px;text-align:center;font-family:'Playfair Display', 'Georgia', serif;font-weight:700;font-size:92px;line-height:1.08;color:#4a1a06;opacity:0;font-style:italic;text-shadow:0 4px 0 #fff6e6,0 0 22px rgba(255,246,230,.75);">most people are missing</div>
+    <div id="half-scale" class="clip" data-start="0" data-duration="5" style="position:absolute;left:0;top:0;width:1080px;height:1920px">
+      <div style="position:absolute;left:526px;top:1050px;width:28px;height:400px;background:#2b1606;border-radius:14px"></div>
+      <div id="half-beam" data-layout-allow-overflow style="position:absolute;left:160px;top:1050px;width:760px;height:24px;background:#2b1606;border-radius:12px;transform-origin:50% 50%">
+        <div style="position:absolute;left:-40px;top:24px;width:200px;height:24px;background:#ffb347;border-radius:0 0 100px 100px;box-shadow:0 8px 0 #7a2e0e"></div>
+        <div style="position:absolute;right:-40px;top:24px;width:200px;height:24px;background:#e0533a;border-radius:0 0 100px 100px;box-shadow:0 8px 0 #7a2e0e"></div>
+      </div>
+      <div style="position:absolute;left:390px;top:1440px;width:300px;height:60px;background:#d9733a;border-radius:30px;box-shadow:0 10px 0 #7a2e0e"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const FT = (s, a, b, t) => tl.fromTo(s, a, Object.assign({ immediateRender: false }, b), t);
+FT("#half-c0",{opacity:0,y:50,scale:.94},{opacity:1,y:0,scale:1,duration:.5,ease:"power4.out"},0.2);
+FT("#half-c1",{opacity:0,y:50,scale:.94},{opacity:1,y:0,scale:1,duration:.5,ease:"power4.out"},0.5);
+FT("#half-c2",{opacity:0,y:50,scale:.94},{opacity:1,y:0,scale:1,duration:.5,ease:"power4.out"},2.6);
+FT("#half-c3",{opacity:0,y:50,scale:.94},{opacity:1,y:0,scale:1,duration:.5,ease:"power4.out"},3);
+
+    FT("#half-beam",{rotation:-12},{rotation:10,duration:.9,ease:"power2.inOut"},.4);
+    tl.to("#half-beam",{rotation:-6,duration:.8,ease:"sine.inOut"},1.3);
+    tl.to("#half-beam",{rotation:4,duration:.8,ease:"sine.inOut"},2.1);
+    tl.to("#half-beam",{rotation:0,duration:.7,ease:"back.out(1.5)"},2.9);
+    window.__timelines["half"] = tl;
+  </script>
+</template>

@@ -1,0 +1,32 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: hidden; font-family: 'Montserrat', 'Helvetica', sans-serif; }
+    #root svg { overflow: visible; }
+  </style>
+  <div id="root" data-composition-id="reg1" data-width="1080" data-height="1920">
+
+  <div id="reg1-sky" class="clip" data-start="0" data-duration="5" style="position:absolute;inset:0;background:linear-gradient(180deg,#e9802a 0%,#f5a548 55%,#ffd28a 100%)"></div>
+  <div id="reg1-sun" class="clip" data-start="0" data-duration="5" style="position:absolute;left:240px;top:170px;width:600px;height:600px;border-radius:300px;background:radial-gradient(circle,rgba(255,244,210,.95) 0%,rgba(255,244,210,0) 68%)"></div>
+  <div id="reg1-wall" class="clip" data-start="0" data-duration="5" style="position:absolute;left:0;right:0;top:0;height:1500px;background:linear-gradient(180deg,#f7b65c,#f0a44a);"></div>
+  <div id="reg1-floor" class="clip" data-start="0" data-duration="5" style="position:absolute;left:0;right:0;top:1500px;bottom:0;background:linear-gradient(180deg,#a85a26,#7a2e0e)"></div>
+  <div id="reg1-line" class="clip" data-start="0" data-duration="5" style="position:absolute;left:0;right:0;top:1498px;height:6px;background:#8a4515;opacity:.55"></div>
+    <div id="reg1-dots" data-layout-allow-safe-zone class="clip" data-start="0" data-duration="5" style="position:absolute;top:120px;right:80px;display:flex;gap:18px"><div style="width:64px;height:64px;border-radius:32px;border:5px solid #2b1606;background:transparent;color:#2b1606;font:800 32px 'Montserrat', 'Helvetica', sans-serif;display:flex;align-items:center;justify-content:center">1</div><div style="width:64px;height:64px;border-radius:32px;border:5px solid #2b1606;background:transparent;color:#2b1606;font:800 32px 'Montserrat', 'Helvetica', sans-serif;display:flex;align-items:center;justify-content:center">2</div><div style="width:64px;height:64px;border-radius:32px;border:5px solid #2b1606;background:#2b1606;color:#ffb347;font:800 32px 'Montserrat', 'Helvetica', sans-serif;display:flex;align-items:center;justify-content:center">3</div><div style="width:64px;height:64px;border-radius:32px;border:5px solid rgba(43,22,6,.35);background:transparent;color:#2b1606;font:800 32px 'Montserrat', 'Helvetica', sans-serif;display:flex;align-items:center;justify-content:center">4</div></div>
+    <div id="reg1-c0" class="clip" data-start="0" data-duration="5" style="position:absolute;left:60px;right:60px;top:230px;text-align:center;font-family:'Montserrat', 'Helvetica', sans-serif;font-weight:800;font-size:64px;line-height:1.08;color:#2b1606;opacity:0;">Every tenancy contract</div><div id="reg1-c1" class="clip" data-start="0" data-duration="5" style="position:absolute;left:60px;right:60px;top:329.12px;text-align:center;font-family:'Playfair Display', 'Georgia', serif;font-weight:700;font-size:120px;line-height:1.08;color:#4a1a06;opacity:0;font-style:italic;text-shadow:0 4px 0 #fff6e6,0 0 22px rgba(255,246,230,.75);">must be registered</div><div id="reg1-c2" class="clip" data-start="0" data-duration="5" style="position:absolute;left:60px;right:60px;top:618.32px;text-align:center;font-family:'Montserrat', 'Helvetica', sans-serif;font-weight:800;font-size:46px;line-height:1.08;color:#2b1606;opacity:0;">with the Dubai Land Department</div>
+    <div id="reg1-card" class="clip" data-start="0" data-duration="5" style="position:absolute;left:260px;top:960px;width:560px;height:440px;background:#fff6e6;border-radius:14px;box-shadow:0 20px 0 #7a2e0e;transform-origin:50% 50%">
+      <div style="font:italic 700 100px 'Playfair Display', 'Georgia', serif;color:#7a2e0e;text-align:center;margin-top:60px">Contract</div>
+      <div style="height:20px;background:#e7c9a0;border-radius:10px;margin:40px 60px 0 60px;width:440px"></div><div style="height:20px;background:#e7c9a0;border-radius:10px;margin:40px 60px 0 60px;width:440px"></div><div style="height:20px;background:#e7c9a0;border-radius:10px;margin:40px 60px 0 60px;width:260px"></div>
+    </div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const FT = (s, a, b, t) => tl.fromTo(s, a, Object.assign({ immediateRender: false }, b), t);
+FT("#reg1-c0",{opacity:0,y:50,scale:.94},{opacity:1,y:0,scale:1,duration:.5,ease:"power4.out"},0.2);
+FT("#reg1-c1",{opacity:0,y:50,scale:.94},{opacity:1,y:0,scale:1,duration:.5,ease:"power4.out"},0.5);
+FT("#reg1-c2",{opacity:0,y:50,scale:.94},{opacity:1,y:0,scale:1,duration:.5,ease:"power4.out"},2.2);
+
+    FT("#reg1-card",{x:-500,rotation:-10},{x:0,rotation:0,duration:.7,ease:"back.out(1.4)"},.2);
+    
+    window.__timelines["reg1"] = tl;
+  </script>
+</template>
