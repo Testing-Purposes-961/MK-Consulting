@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #f5a548; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="64.5" data-width="1080" data-height="1920">
+      <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0" data-duration="6" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="decree" data-composition-id="decree" data-composition-src="compositions/decree.html" data-start="6" data-duration="5.5" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="headlines" data-composition-id="headlines" data-composition-src="compositions/headlines.html" data-start="11.5" data-duration="3.5" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="half" data-composition-id="half" data-composition-src="compositions/half.html" data-start="15" data-duration="5" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="notice" data-composition-id="notice" data-composition-src="compositions/notice.html" data-start="20" data-duration="4" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="old" data-composition-id="old" data-composition-src="compositions/old.html" data-start="24" data-duration="5.5" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="new" data-composition-id="new" data-composition-src="compositions/new.html" data-start="29.5" data-duration="3" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="evict" data-composition-id="evict" data-composition-src="compositions/evict.html" data-start="32.5" data-duration="3" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="stay" data-composition-id="stay" data-composition-src="compositions/stay.html" data-start="35.5" data-duration="5" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="reg1" data-composition-id="reg1" data-composition-src="compositions/reg1.html" data-start="40.5" data-duration="5" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="reg2" data-composition-id="reg2" data-composition-src="compositions/reg2.html" data-start="45.5" data-duration="5" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="centre" data-composition-id="centre" data-composition-src="compositions/centre.html" data-start="50.5" data-duration="5" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="cta1" data-composition-id="cta1" data-composition-src="compositions/cta1.html" data-start="55.5" data-duration="5.5" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <div id="cta2" data-composition-id="cta2" data-composition-src="compositions/cta2.html" data-start="61" data-duration="3.5" data-track-index="1" data-width="1080" data-height="1920" class="clip"></div>
+      <audio id="vo-hook" src="assets/vo/hook.mp3" data-start="0.1" data-duration="5.72" data-volume="1"></audio>
+      <audio id="vo-decree" src="assets/vo/decree.mp3" data-start="6.1" data-duration="4.83" data-volume="1"></audio>
+      <audio id="vo-headlines" src="assets/vo/headlines.mp3" data-start="11.6" data-duration="2.93" data-volume="1"></audio>
+      <audio id="vo-half" src="assets/vo/half.mp3" data-start="15.1" data-duration="4.13" data-volume="1"></audio>
+      <audio id="vo-notice" src="assets/vo/notice.mp3" data-start="20.1" data-duration="3.4" data-volume="1"></audio>
+      <audio id="vo-old" src="assets/vo/old.mp3" data-start="24.1" data-duration="4.68" data-volume="1"></audio>
+      <audio id="vo-new" src="assets/vo/new.mp3" data-start="29.6" data-duration="2.12" data-volume="1"></audio>
+      <audio id="vo-evict" src="assets/vo/evict.mp3" data-start="32.6" data-duration="2.35" data-volume="1"></audio>
+      <audio id="vo-stay" src="assets/vo/stay.mp3" data-start="35.6" data-duration="4.36" data-volume="1"></audio>
+      <audio id="vo-reg1" src="assets/vo/reg1.mp3" data-start="40.6" data-duration="4.44" data-volume="1"></audio>
+      <audio id="vo-reg2" src="assets/vo/reg2.mp3" data-start="45.6" data-duration="4.36" data-volume="1"></audio>
+      <audio id="vo-centre" src="assets/vo/centre.mp3" data-start="50.6" data-duration="4.44" data-volume="1"></audio>
+      <audio id="vo-cta1" src="assets/vo/cta1.mp3" data-start="55.6" data-duration="4.83" data-volume="1"></audio>
+      <audio id="vo-cta2" src="assets/vo/cta2.mp3" data-start="61.1" data-duration="2.59" data-volume="1"></audio>
+      <audio id="music" src="assets/music.m4a" data-start="0" data-duration="64.5" data-volume="0.22"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

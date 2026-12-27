@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: hidden; font-family: 'Montserrat', 'Helvetica', sans-serif; }
+    #root svg { overflow: visible; }
+  </style>
+  <div id="root" data-composition-id="stay" data-width="1080" data-height="1920">
+
+  <div id="stay-sky" class="clip" data-start="0" data-duration="5" style="position:absolute;inset:0;background:linear-gradient(180deg,#e9802a 0%,#f5a548 55%,#ffd28a 100%)"></div>
+  <div id="stay-sun" class="clip" data-start="0" data-duration="5" style="position:absolute;left:240px;top:170px;width:600px;height:600px;border-radius:300px;background:radial-gradient(circle,rgba(255,244,210,.95) 0%,rgba(255,244,210,0) 68%)"></div>
+  <div id="stay-wall" class="clip" data-start="0" data-duration="5" style="position:absolute;left:0;right:0;top:0;height:1500px;background:linear-gradient(180deg,#f7b65c,#f0a44a);"></div>
+  <div id="stay-floor" class="clip" data-start="0" data-duration="5" style="position:absolute;left:0;right:0;top:1500px;bottom:0;background:linear-gradient(180deg,#a85a26,#7a2e0e)"></div>
+  <div id="stay-line" class="clip" data-start="0" data-duration="5" style="position:absolute;left:0;right:0;top:1498px;height:6px;background:#8a4515;opacity:.55"></div>
+    <div id="stay-dots" data-layout-allow-safe-zone class="clip" data-start="0" data-duration="5" style="position:absolute;top:120px;right:80px;display:flex;gap:18px"><div style="width:64px;height:64px;border-radius:32px;border:5px solid #2b1606;background:transparent;color:#2b1606;font:800 32px 'Montserrat', 'Helvetica', sans-serif;display:flex;align-items:center;justify-content:center">1</div><div style="width:64px;height:64px;border-radius:32px;border:5px solid #2b1606;background:transparent;color:#2b1606;font:800 32px 'Montserrat', 'Helvetica', sans-serif;display:flex;align-items:center;justify-content:center">2</div><div style="width:64px;height:64px;border-radius:32px;border:5px solid #2b1606;background:#2b1606;color:#ffb347;font:800 32px 'Montserrat', 'Helvetica', sans-serif;display:flex;align-items:center;justify-content:center">3</div><div style="width:64px;height:64px;border-radius:32px;border:5px solid rgba(43,22,6,.35);background:transparent;color:#2b1606;font:800 32px 'Montserrat', 'Helvetica', sans-serif;display:flex;align-items:center;justify-content:center">4</div></div>
+    <div id="stay-c0" class="clip" data-start="0" data-duration="5" style="position:absolute;left:60px;right:60px;top:230px;text-align:center;font-family:'Montserrat', 'Helvetica', sans-serif;font-weight:800;font-size:64px;line-height:1.08;color:#2b1606;opacity:0;">If you're staying put,</div><div id="stay-c1" class="clip" data-start="0" data-duration="5" style="position:absolute;left:60px;right:60px;top:329.12px;text-align:center;font-family:'Playfair Display', 'Georgia', serif;font-weight:700;font-size:96px;line-height:1.08;color:#4a1a06;opacity:0;font-style:italic;text-shadow:0 4px 0 #fff6e6,0 0 22px rgba(255,246,230,.75);">a judge can order you out</div><div id="stay-c2" class="clip" data-start="0" data-duration="5" style="position:absolute;left:60px;right:60px;top:566.48px;text-align:center;font-family:'Montserrat', 'Helvetica', sans-serif;font-weight:800;font-size:40px;line-height:1.08;color:#2b1606;opacity:0;">A Rental Disputes Centre judge decides.</div>
+    <div id="stay-bench" class="clip" data-start="0" data-duration="5" style="position:absolute;left:200px;top:1280px;width:680px;height:200px;background:#7a2e0e;border-radius:18px;box-shadow:0 14px 0 #4a1a06"></div>
+    <div id="stay-gavel" class="clip" data-start="0" data-duration="5" style="position:absolute;left:580px;top:880px;width:380px;height:380px;transform-origin:100% 100%">
+      <div style="position:absolute;left:120px;top:0;width:90px;height:300px;background:#f2c48a;border-radius:20px"></div>
+      <div style="position:absolute;left:40px;top:-40px;width:250px;height:110px;background:#2b1606;border-radius:18px"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const FT = (s, a, b, t) => tl.fromTo(s, a, Object.assign({ immediateRender: false }, b), t);
+FT("#stay-c0",{opacity:0,y:50,scale:.94},{opacity:1,y:0,scale:1,duration:.5,ease:"power4.out"},0.2);
+FT("#stay-c1",{opacity:0,y:50,scale:.94},{opacity:1,y:0,scale:1,duration:.5,ease:"power4.out"},0.8);
+FT("#stay-c2",{opacity:0,y:50,scale:.94},{opacity:1,y:0,scale:1,duration:.5,ease:"power4.out"},3);
+
+    FT("#stay-gavel",{rotation:-70},{rotation:0,duration:.35,ease:"power4.in"},2.2);
+    FT("#stay-bench",{y:0},{y:14,duration:.08,yoyo:true,repeat:1,ease:"none"},2.55);
+    FT("#stay-gavel",{rotation:0},{rotation:-50,duration:.5,ease:"power2.out"},3.2);
+    window.__timelines["stay"] = tl;
+  </script>
+</template>
