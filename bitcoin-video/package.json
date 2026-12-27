@@ -2,16 +2,26 @@
   "name": "bitcoin-video",
   "private": true,
   "scripts": {
-    "render": "remotion render src/index.ts BitcoinVsProperty out/bitcoin-vs-property.mp4"
+    "render": "remotion render src/index.ts BitcoinVsProperty out/bitcoin-vs-property.mp4",
+    "render:explainer": "remotion render src/index.ts RentalLawExplainer out/rental-law-explainer.mp4",
+    "web:dev": "vite --config web/vite.config.ts",
+    "web:build": "vite build --config web/vite.config.ts",
+    "web:preview": "vite preview --config web/vite.config.ts"
   },
   "dependencies": {
     "@react-three/fiber": "8.17.10",
     "@remotion/cli": "4.0.550",
+    "@remotion/player": "4.0.550",
     "@remotion/three": "4.0.550",
     "@types/three": "0.170.0",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "remotion": "4.0.550",
     "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "5.4.11"
   }
 }
